@@ -11,4 +11,4 @@ def main():
 if __name__ == "__main__":
     main()
 
-# Entry for the make.fun bounty: The Funniest Deadline Excuse
+# Entry for the make.fun bounty: The Funniest Deadline Excuse (final)
